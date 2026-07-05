@@ -1,0 +1,16 @@
+# =============================================================================
+# requirements.txt — AI Nutrition Agent dependencies
+# Install with: pip install -r requirements.txt
+# =============================================================================
+
+# Web framework
+flask>=3.0.0
+
+# IBM watsonx.ai Python SDK
+ibm-watsonx-ai>=1.0.0
+
+# Environment variable loader
+python-dotenv>=1.0.0
+
+# IBM Cloud authentication (pulled in by ibm-watsonx-ai, listed explicitly)
+ibm-cloud-sdk-core>=3.18.0
